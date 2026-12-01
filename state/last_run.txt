@@ -1,22 +1,7 @@
-[오류] 약국 조회 실패: HTTP 504: {
-  "OpenAPI_ServiceResponse": {
-    "cmmMsgHeader": {
-      "errMsg": "SERVICETIMEOUT_ERROR",
-      "returnAuthMsg": "서비스 연결실패 에러",
-      "returnReasonCode": "05"
-    }
-  }
-}
-
-[오류] 의원 조회 실패: HTTP 504: {
-  "OpenAPI_ServiceResponse": {
-    "cmmMsgHeader": {
-      "errMsg": "SERVICETIMEOUT_ERROR",
-      "returnAuthMsg": "서비스 연결실패 에러",
-      "returnReasonCode": "05"
-    }
-  }
-}
-
-[조회] hospitals: 서울 20261031 이후 0건
-[중단] 조회 실패: 약국, 의원 — 이번 회차는 발송과 이력 저장을 건너뜁니다
+[조회] pharmacies: 서울 20261101 이후 22건
+[조회] clinics: 서울 20261101 이후 51건
+[조회] hospitals: 서울 20261101 이후 0건
+[결과] 대시보드 73건, 알림 대상 기간 내 20건, 새로 알릴 11건
+[대시보드] 213건 저장
+[카카오] 나에게 5개 메시지 발송
+[카카오] 두 번째 받는 사람에게 5개 메시지 발송
