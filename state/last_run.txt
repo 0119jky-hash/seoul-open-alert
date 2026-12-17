@@ -1,4 +1,9 @@
-[오류] 약국 조회 실패: <urlopen error timed out>
-[오류] 의원 조회 실패: <urlopen error timed out>
-[오류] 병원 조회 실패: <urlopen error timed out>
-[중단] 조회 실패: 약국, 의원, 병원 — 이번 회차는 발송과 이력 저장을 건너뜁니다
+[조회] pharmacies: 서울 20261117 이후 24건
+[조회] clinics: 서울 20261117 이후 59건
+[조회] hospitals: 서울 20261117 이후 0건
+[결과] 대시보드 83건, 알림 대상 기간 내 16건, 새로 알릴 8건
+[대시보드] 248건 저장
+[카카오] KAKAO_REFRESH_TOKEN 갱신됨
+[카카오] 나에게 3개 메시지 발송
+[카카오] KAKAO_REFRESH_TOKEN_2 갱신됨
+[카카오] 두 번째 받는 사람에게 3개 메시지 발송
